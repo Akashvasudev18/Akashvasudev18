@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋 I'm Akash Vasudev
 
-<!--
-**Akashvasudev18/Akashvasudev18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Student at Bhilai Institute of Technology (2023–2027)
 
-Here are some ideas to get you started:
+💻 AI & Full-Stack Developer passionate about building intelligent software and scalable backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently:
+- Summer School Intern @ IIT Jammu (I3C)
+- Open Source Contributor
+- Building AI-powered applications and workflow automation
+
+🛠 Tech Stack
+Python • FastAPI • React • JavaScript • PostgreSQL • Docker • Git • GitHub • XGBoost • OpenCV • n8n • Gemini API
+
+📌 Featured Projects
+• CareFlux – AI-powered healthcare operations platform
+• ThinkLab – LLM-based reasoning evaluation platform
+• OMR Sheet Recognition – Computer Vision using OpenCV & YOLO
+
+🌱 Always learning, building, and contributing to Open Source.
+
+📫 Connect with me
+LinkedIn
+Email
